@@ -1,0 +1,23 @@
+# This repository intentionally contains only the JobPilot backend and frontend.
+/*
+!/.gitignore
+!/README.md
+!/job-agent-lab/
+!/job-agent-web/
+
+# Local workspace and generated files
+/.idea/
+/logs/
+**/.idea/
+**/.vscode/
+**/target/
+**/node_modules/
+**/dist/
+**/*.log
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx

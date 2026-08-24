@@ -1,0 +1,8 @@
+package com.ruan.jobagent.exception.auth;
+
+public class LoginException extends RuntimeException {
+
+    public LoginException(String message, Throwable cause) {
+        super(message, cause);
+    }
+}

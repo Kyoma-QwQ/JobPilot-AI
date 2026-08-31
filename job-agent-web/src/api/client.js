@@ -1,6 +1,6 @@
 import { clearStoredToken, getStoredToken } from '../utils/token'
 
-const API_PREFIX = '/backend'
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/backend').replace(/\/+$/, '')
 let unauthorizedHandler = null
 let lastRejectedToken = null
 
@@ -44,13 +44,13 @@ export async function request(path, options = {}) {
 
   let response
   try {
-    response = await fetch(`${API_PREFIX}${path}`, {
+    response = await fetch(`${API_BASE_URL}${path}`, {
       method,
       headers,
       body: body === undefined ? undefined : JSON.stringify(body),
     })
   } catch {
-    throw new ApiError('无法连接后端服务，请确认 8082 端口已经启动。')
+    throw new ApiError('无法连接后端服务，请稍后重试。')
   }
 
   const data = parseResponse(await response.text())

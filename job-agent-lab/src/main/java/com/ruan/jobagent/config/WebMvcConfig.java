@@ -45,7 +45,8 @@ public class WebMvcConfig implements WebMvcConfigurer {
                 .allowedOrigins(
                         "http://localhost:5173",
                         "http://127.0.0.1:5173",
-                        "https://jobpilot-ai.tuoqingy26222.workers.dev"
+                        "https://jobpilot-ai.tuoqingy26222.workers.dev",
+                        "https://jobpilot-d3gxgbzmn99394f21-1478330662.tcloudbaseapp.com"
                 )
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("Authorization", "Content-Type")
